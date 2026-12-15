@@ -1,6 +1,6 @@
 # Pruebas anteriores
 
-Ensayos o exámenes anteriores del Fundamentals, si se consiguen. Una fila por archivo.
+La Dirección de Pregrado no publica el examen, así que no hay pruebas oficiales anteriores. Esta carpeta lleva el registro de los ensayos propios: cuándo se hicieron, el puntaje por módulo y los ramos con más errores.
 
-| Año | Módulo | Archivo | Pauta |
-|---|---|---|---|
+| Fecha | Ensayo | M1 | M2 | M3 | Ramos con más errores |
+|---|---|---|---|---|---|

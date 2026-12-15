@@ -16,9 +16,11 @@ Las rendiciones anteriores muestran que M2 Ciencias es el módulo que más se re
 
 | Carpeta | Qué contiene |
 | --- | --- |
-| [`temario/`](temario/README.md) | Estructura del examen y temario oficial por ramo (de SIDING) |
-| [`guias/`](guias/README.md) | Guías de ejercicios oficiales por semestre, con transcripción a Markdown |
-| [`pruebas-anteriores/`](pruebas-anteriores/README.md) | Ensayos o exámenes anteriores, si se consiguen |
+| [`temario/`](temario/README.md) | Estructura del examen, aprobación y [qué entra ramo por ramo](temario/indicadores.md) |
+| [`guias/`](guias/README.md) | Qué guías publica SIDING y en qué orden usarlas (los archivos van en un repo privado) |
+| [`pruebas-anteriores/`](pruebas-anteriores/README.md) | Registro de ensayos propios (el examen oficial no se publica) |
 | [`apuntes/`](apuntes/) | Resúmenes y apuntes por módulo: M1 Matemáticas, M2 Ciencias, M3 Ingeniería |
 
 Para Electricidad y Magnetismo, el material completo está en `material-fis1533`.
+
+Este repositorio es público. El material oficial de SIDING (guías, ejercicios resueltos, apuntes de Ética y el FE Handbook, que es de uso exclusivo para alumnos de Ingeniería UC) se guarda aparte, en un repositorio privado.

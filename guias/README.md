@@ -1,8 +1,8 @@
 # Guías de ejercicios
 
-Una carpeta por semestre (`2025-2/`, `2026-1/`, ...), con el PDF y su transcripción en `markdown/` para uso personal. Este repositorio es público: las guías oficiales y el material de SIDING no se suben aquí.
+Este repositorio es público, así que las guías oficiales y el resto del material de SIDING no se suben aquí: van en un repositorio privado. Aquí queda solo la lista de qué existe y en qué orden usarlo.
 
-## Lo que publica SIDING (actualizado a noviembre de 2026)
+## Lo que publica SIDING (revisado el 15 de diciembre de 2026)
 
 En el orden en que conviene usarlo:
 
