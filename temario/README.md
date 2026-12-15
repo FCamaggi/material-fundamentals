@@ -1,6 +1,8 @@
 # Estructura del examen
 
-Fuente: copia sin fecha del temario publicado en SIDING (sección Ciclo 1: Licenciatura, Examen de Competencias Fundamentales). Confirmar contra SIDING y guardar aquí el temario oficial vigente.
+Fuente: SIDING, en Pregrado > Ciclo 1: Licenciatura > Examen Competencias Fundamentales C2013 (secciones Estructura del Examen, Tópicos/Cursos por Módulo, Calendario, Calculadora y Materiales, Instrucciones del Examen y Aprobación). La tabla de preguntas por ramo viene de una copia sin fecha de esa página y hay que confirmarla.
+
+Rendición 2027-1: presencial, jueves 25 y viernes 26 de febrero de 2027.
 
 | Módulo | Preguntas | Duración |
 |---|---|---|
@@ -8,7 +10,7 @@ Fuente: copia sin fecha del temario publicado en SIDING (sección Ciclo 1: Licen
 | M2 Ciencias | 48 | 2 h 50 min |
 | M3 Ingeniería | 32 | 1 h 55 min |
 
-Normalmente M1 y M3 se rinden el mismo día y M2 otro día.
+Qué módulo va cada día está en el Calendario de SIDING.
 
 | Ramo | Módulo | Preguntas |
 |---|---|---|
@@ -28,7 +30,7 @@ Normalmente M1 y M3 se rinden el mismo día y M2 otro día.
 
 ## Por confirmar
 
-- Fecha y horario de la convocatoria (esperada 25-02-2027).
-- Si se permite calculadora o formulario.
-- Criterio de aprobación.
-- Requisitos de entrega antes del examen.
+- Módulo, hora y sala de cada día (Calendario).
+- Calculadora y materiales permitidos, incluido el Fundamentals of Engineering Supplied-reference Handbook (Calculadora y Materiales; Manual).
+- Puntaje de aprobación y de distinción (Aprobación).
+- Requisitos antes del examen (Requisitos; Instrucciones del Examen).

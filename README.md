@@ -2,9 +2,15 @@
 
 Temario, guías de ejercicios, ensayos y apuntes para preparar el Fundamentals, ordenados por módulo y ramo.
 
+Rendición 2027-1: presencial, jueves 25 y viernes 26 de febrero de 2027. Desde 2028 el examen se rinde a fines de enero y de julio, y solo en la versión CRR2022, que no incluye Ética.
+
 **Guía de estudio:** repositorio `guia-estudio-fundamentals`.
 
 > Este material es de sus autores. Aquí solo está reunido para estudiar. Lee [CREDITOS.md](CREDITOS.md) antes de redistribuirlo.
+
+## Qué estudiar primero
+
+Las rendiciones anteriores muestran que M2 Ciencias es el módulo que más se reprueba, seguido de M1 Matemáticas, y que M3 Ingeniería se aprueba casi siempre. Por eso conviene dar a M1 y M2 la mayor parte del tiempo, más de 15 días de estudio a cada uno, y a M3 lo justo.
 
 ## Qué hay y dónde
 
